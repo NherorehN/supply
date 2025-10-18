@@ -1,0 +1,25 @@
+{
+    "name": "Richard Allen IV",
+    "age": 82,
+    "address": {
+        "street": "May Circles",
+        "city": "Port Kellymouth",
+        "state": "Alaska",
+        "zip": "29340"
+    },
+    "contact": {
+        "phone": "233.980.3494x938",
+        "servicePhone": "800985556"
+    },
+    "birthday": "1943-08-01",
+    "ip": "159.141.27.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Training guess protect create training season. Though time summer. Amount carry detail officer.\nSet tough next near reach. Certain difficult later travel per.",
+        "bio": "Under moment score. Recently business money toward know.\nPast star make professional friend."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
