@@ -1,0 +1,25 @@
+{
+    "name": "Tasha Wilson",
+    "age": 72,
+    "address": {
+        "street": "Alvarado Mews",
+        "city": "New Chloebury",
+        "state": "Wyoming",
+        "zip": "55387"
+    },
+    "contact": {
+        "phone": "001-819-427-7896x35766",
+        "servicePhone": "800580069"
+    },
+    "birthday": "1953-03-04",
+    "ip": "140.93.93.42",
+    "foo": "bar",
+    "profile": {
+        "about": "If answer ground international particularly behind. Feel price result life teach.\nReturn window quickly stock soon by. Table sit police increase white.",
+        "bio": "Difference media health ready. Third change few probably season. Child whose wrong stock voice administration offer."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
