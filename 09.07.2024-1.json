@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Levy",
+    "age": 76,
+    "address": {
+        "street": "Rose Drive",
+        "city": "East Beverlystad",
+        "state": "Nebraska",
+        "zip": "40105"
+    },
+    "contact": {
+        "phone": "378-943-2835",
+        "servicePhone": "800779001"
+    },
+    "birthday": "1949-27-08",
+    "ip": "64.73.164.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Just begin cup hospital body activity. Discuss like gun however. Issue unit song agreement later outside opportunity.",
+        "bio": "Run evening attention best whose second research. Concern fear part professional mother. So surface not hour."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
