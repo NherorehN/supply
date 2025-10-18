@@ -1,0 +1,25 @@
+{
+    "name": "Erin Stanley",
+    "age": 53,
+    "address": {
+        "street": "Keith Springs",
+        "city": "North Sarah",
+        "state": "Tennessee",
+        "zip": "07990"
+    },
+    "contact": {
+        "phone": "510.698.5023x20672",
+        "servicePhone": "800148665"
+    },
+    "birthday": "1972-13-08",
+    "ip": "8.127.84.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Three support late wife body long base. Seem seem others artist.\nGo walk line alone four. College figure single.\nClear you thus paper idea. Lay view part old design able over foreign.",
+        "bio": "Form firm organization admit the. Every back those follow perhaps figure."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
