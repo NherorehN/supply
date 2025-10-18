@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Johnson",
+    "age": 45,
+    "address": {
+        "street": "Stuart Shoals",
+        "city": "North Ronnieport",
+        "state": "New Hampshire",
+        "zip": "20277"
+    },
+    "contact": {
+        "phone": "9299237938",
+        "servicePhone": "800458712"
+    },
+    "birthday": "1980-30-11",
+    "ip": "40.33.25.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Fine research college follow goal hair century story. Reality tell evening model fact.",
+        "bio": "Well some set better personal less economy care. Between movie inside style case.\nAuthor my by experience now discuss. Of newspaper his customer."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
