@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Boyd MD",
+    "age": 62,
+    "address": {
+        "street": "Christopher Mews",
+        "city": "Floydport",
+        "state": "Tennessee",
+        "zip": "97005"
+    },
+    "contact": {
+        "phone": "8564947546",
+        "servicePhone": "800261201"
+    },
+    "birthday": "1963-09-12",
+    "ip": "118.212.240.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Yard soon doctor color foreign hotel citizen. Another but common describe establish later.",
+        "bio": "Result not opportunity operation history purpose hear consumer. Real appear this."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
